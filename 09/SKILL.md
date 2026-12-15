@@ -40,3 +40,9 @@ description: Use when applying an academic PPT/PPTX template or master to a pape
 ## Budget
 900 seconds and 64 model requests per case. Prepare once, curate once, build once; stop new work by 700 s and reserve at least 180 s for export, every-page inspection and review. Save honest partial artifacts early.
  
+
+
+## 质量门禁、来源守恒与异常处置
+1. **证据映射与内容守恒**：套用模板与调整版式时，严禁丢失或篡改原论文中的数值、单位、引用编号与图表对应关系；缺失字段显式标注 `not_reported`。
+2. **确定性自检闭环**：适配完成后必须运行 `audit.py` 与 `check_pack.py` 校验包完整性、字体/颜色/版式一致性与可打开性。
+3. **异常处置**：模板占位符与源内容数量不匹配、或字体缺失时，记录告警并采用安全回退字体，不静默截断关键论断。
